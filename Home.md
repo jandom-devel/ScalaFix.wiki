@@ -5,34 +5,38 @@ This pages are still very rough and mostly though to be used by developers.
 Here follows the result of the benchmarks of ScalaFix on an Interl Core i5 2500K.
 
 ```
-[info] Benchmark                                      Mode  Cnt      Score     Error  Units
-[info] Chain.FWLFinite                                avgt    5    937.430 ±  26.726  us/op
-[info] Chain.FWLGraph                                 avgt    5   1325.456 ±   9.754  us/op
-[info] Chain.FWLGraphOptimized                        avgt    5    935.955 ±   9.226  us/op
-[info] Chain.IWLInfinite                              avgt    5   1364.773 ±  10.772  us/op
-[info] Chain.IWLInfiniteOptimized                     avgt    5   1341.976 ±   8.639  us/op
-[info] Chain.RRFinite                                 avgt    5    193.573 ±   0.625  us/op
-[info] Chain.RRFiniteWithCombos                       avgt    5    578.155 ±   6.753  us/op
-[info] Chain.RRGraph                                  avgt    5    524.946 ±   7.627  us/op
-[info] Chain.RRGraphWithCombos                        avgt    5    610.107 ±   2.809  us/op
-[info] Chain.RRGraphWithLocalizedCombos               avgt    5    882.684 ±   9.832  us/op
-[info] Clique.WLfinite                                avgt    5   5994.798 ±  35.210  us/op
-[info] Clique.WLfiniteWithCombos                      avgt    5   5461.560 ±  26.615  us/op
-[info] Clique.WLgraph                                 avgt    5   5302.853 ±  23.337  us/op
-[info] Clique.WLgraphWithCombos                       avgt    5   5663.390 ±  36.329  us/op
-[info] Clique.WLgraphWithLocalizedCombos              avgt    5  13935.051 ± 140.794  us/op
-[info] Clique.finite                                  avgt    5   5817.366 ±  28.722  us/op
-[info] Clique.finiteWithCombos                        avgt    5   5338.609 ±  20.098  us/op
-[info] Clique.graph                                   avgt    5   5338.321 ±  17.619  us/op
-[info] Clique.graphWithCombos                         avgt    5   5620.464 ± 104.237  us/op
-[info] Clique.graphWithLocalizedCombos                avgt    5  14404.849 ± 132.751  us/op
-[info] ReachingDefs.array                             avgt    5     29.546 ±   0.098  us/op
-[info] ReachingDefs.arrayWithCombos                   avgt    5     47.623 ±   0.111  us/op
-[info] ReachingDefs.hashMap                           avgt    5     30.515 ±   0.188  us/op
-[info] ReachingDefs.hashMapWithCombos                 avgt    5     47.061 ±   0.141  us/op
-[info] ReachingDefs.scalafix                          avgt    5     30.350 ±   0.070  us/op
-[info] ReachingDefs.scalafixGraph                     avgt    5     34.758 ±   0.232  us/op
-[info] ReachingDefs.scalafixGraphWithCombos           avgt    5     57.249 ±   0.241  us/op
-[info] ReachingDefs.scalafixGraphWithLocalizedCombos  avgt    5     40.594 ±   0.202  us/op
-[info] ReachingDefs.scalafixWithCombos                avgt    5     47.816 ±   0.308  us/op
+[info] Benchmark                                           Mode  Cnt      Score      Error  Units
+[info] ChainBench.FWLFinite                                avgt    5    961.433 ±    3.149  us/op
+[info] ChainBench.FWLGraph                                 avgt    5   1312.580 ±    1.249  us/op
+[info] ChainBench.FWLGraphOptimized                        avgt    5    950.021 ±    3.758  us/op
+[info] ChainBench.IWLInfinite                              avgt    5   1522.936 ±   38.849  us/op
+[info] ChainBench.IWLInfiniteOptimized                     avgt    5   1300.350 ±    5.264  us/op
+[info] ChainBench.RRFinite                                 avgt    5    196.792 ±    1.523  us/op
+[info] ChainBench.RRFiniteWithCombos                       avgt    5    613.278 ±    3.828  us/op
+[info] ChainBench.RRGraph                                  avgt    5    510.733 ±    2.583  us/op
+[info] ChainBench.RRGraphWithCombos                        avgt    5    602.121 ±    4.990  us/op
+[info] ChainBench.RRGraphWithLocalizedCombos               avgt    5    935.072 ±   25.649  us/op
+[info] CliqueBench.WLfinite                                avgt    5   5072.671 ±   32.267  us/op
+[info] CliqueBench.WLfiniteWithCombos                      avgt    5   5417.602 ±   38.180  us/op
+[info] CliqueBench.WLgraph                                 avgt    5   5503.376 ±   41.808  us/op
+[info] CliqueBench.WLgraphWithCombos                       avgt    5   5699.070 ±   63.861  us/op
+[info] CliqueBench.WLgraphWithLocalizedCombos              avgt    5  13929.212 ±  103.119  us/op
+[info] CliqueBench.finite                                  avgt    5   5096.701 ±   19.542  us/op
+[info] CliqueBench.finiteWithCombos                        avgt    5   4827.601 ±   15.643  us/op
+[info] CliqueBench.graph                                   avgt    5   5778.961 ±   43.581  us/op
+[info] CliqueBench.graphWithCombos                         avgt    5   5618.793 ±  204.670  us/op
+[info] CliqueBench.graphWithLocalizedCombos                avgt    5  14771.505 ±   99.115  us/op
+[info] DFOrderingBench.chainFinite                         avgt    5    205.304 ±    1.651  us/op
+[info] DFOrderingBench.chainGraph                          avgt    5    229.374 ±    2.388  us/op
+[info] DFOrderingBench.cliqueFinite                        avgt    5  59361.134 ± 2354.012  us/op
+[info] DFOrderingBench.cliqueGraph                         avgt    5  79631.702 ± 2219.367  us/op
+[info] ReachingDefsBench.array                             avgt    5     29.546 ±    0.322  us/op
+[info] ReachingDefsBench.arrayWithCombos                   avgt    5     47.940 ±    0.178  us/op
+[info] ReachingDefsBench.hashMap                           avgt    5     30.764 ±    0.110  us/op
+[info] ReachingDefsBench.hashMapWithCombos                 avgt    5     48.135 ±    0.413  us/op
+[info] ReachingDefsBench.scalafix                          avgt    5     30.163 ±    0.133  us/op
+[info] ReachingDefsBench.scalafixGraph                     avgt    5     36.277 ±    0.326  us/op
+[info] ReachingDefsBench.scalafixGraphWithCombos           avgt    5     58.380 ±    0.342  us/op
+[info] ReachingDefsBench.scalafixGraphWithLocalizedCombos  avgt    5     41.462 ±    0.429  us/op
+[info] ReachingDefsBench.scalafixWithCombos                avgt    5     48.399 ±    0.373  us/op
 ```
